@@ -520,6 +520,8 @@ Those are applications and resources that their functionality is directred relat
 [GeoGebra](https://www.geogebra.org/) :c-web: :c-pc: - Advanced graphing calculator with a desktop version  
 [Desmos](https://www.desmos.com/calculator) :c-web: :c-proprietary: - Online graphing calculator with educational purposes
 
+[Health Vietnam](https://healthvietnam.com/en/tools) :c-web: :c-proprietary: - 60 browser-private clinical calculators, 52 health quizzes, 134,700+ Vietnam facilities directory, and zero-auth read-only Remote MCP (educational reference only)
+
 ## File management
 [Files](https://files.community/) :c-windows: - File explorer that improves upon Windows's original file explorer  
 [Directory Opus](https://www.gpsoft.com.au/) :c-windows: :c-paid: :c-proprietary: - Extremely powerful file manager for Windows  
